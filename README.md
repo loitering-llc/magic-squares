@@ -11,7 +11,7 @@ This is the web copy of our Magic Squares iPhone app. Give it a word of three to
 - **A word square** that reads the same across as down, with your word on the top row.
 - **A magic square** that adds up to your word's value, where A = 1 and Z = 26.
 
-Open `index.html` in a browser, or add `?word=bench` to the address.
+Open `index.html` in a browser, or add `?word=idle` to the address.
 
 ### How it's split
 
